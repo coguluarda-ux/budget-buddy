@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Budget Buddy</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header>
+      <p class="eyebrow">Simple money tracker</p>
+      <h1>Budget Buddy</h1>
+      <p class="intro">Add income and expenses. Your data stays in this browser.</p>
+    </header>
+
+    <section class="summary" aria-label="Budget summary">
+      <article><span>Balance</span><strong id="balance">$0.00</strong></article>
+      <article><span>Income</span><strong id="income">$0.00</strong></article>
+      <article><span>Expenses</span><strong id="expenses">$0.00</strong></article>
+    </section>
+
+    <section class="panel">
+      <h2>Add transaction</h2>
+      <form id="transaction-form">
+        <label>Description<input id="description" required maxlength="60" placeholder="e.g. Bus ticket" /></label>
+        <label>Amount<input id="amount" required type="number" min="0.01" step="0.01" placeholder="0.00" /></label>
+        <label>Type<select id="type"><option value="expense">Expense</option><option value="income">Income</option></select></label>
+        <label>Category<select id="category"><option>Food</option><option>Transport</option><option>Shopping</option><option>Entertainment</option><option>Bills</option><option>Other</option></select></label>
+        <button type="submit">Add transaction</button>
+      </form>
+    </section>
+
+    <section class="panel">
+      <div class="section-title"><h2>Transactions</h2><button id="clear-all" class="quiet" type="button">Clear all</button></div>
+      <p id="empty-state">No transactions yet.</p>
+      <ul id="transactions" aria-live="polite"></ul>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
