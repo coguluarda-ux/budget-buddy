@@ -1,0 +1,31 @@
+:root { font-family: Arial, sans-serif; color: #172033; background: #f5f7fb; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+.app { max-width: 850px; margin: auto; padding: 40px 20px 64px; }
+header { margin-bottom: 28px; }
+h1, h2, p { margin-top: 0; }
+h1 { font-size: clamp(2.1rem, 6vw, 3.6rem); margin-bottom: 8px; }
+h2 { font-size: 1.1rem; }
+.eyebrow { color: #5751d8; font-weight: bold; text-transform: uppercase; font-size: .76rem; letter-spacing: .08em; margin-bottom: 8px; }
+.intro { color: #596276; }
+.summary { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 18px; }
+.summary article, .panel { background: white; border: 1px solid #e4e8f0; border-radius: 14px; box-shadow: 0 4px 20px #1720330b; }
+.summary article { padding: 18px; }
+.summary span { display: block; color: #596276; font-size: .9rem; margin-bottom: 6px; }
+.summary strong { font-size: 1.35rem; }
+.panel { padding: 22px; margin-top: 18px; }
+form { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 12px; align-items: end; }
+label { font-weight: bold; font-size: .85rem; }
+input, select, button { width: 100%; margin-top: 6px; padding: 11px 12px; border-radius: 8px; border: 1px solid #cbd2df; font: inherit; }
+button { cursor: pointer; border: 0; background: #5751d8; color: white; font-weight: bold; }
+button:hover { background: #433db9; }
+.section-title { display: flex; justify-content: space-between; align-items: center; }
+.quiet { width: auto; margin: 0; padding: 7px 10px; color: #a22; background: #fff1f1; }
+.quiet:hover { background: #ffe0e0; }
+ul { list-style: none; padding: 0; margin: 0; }
+li { display: grid; grid-template-columns: 1fr auto auto; align-items: center; gap: 12px; padding: 13px 0; border-top: 1px solid #e8ebf1; }
+.meta { color: #687286; font-size: .85rem; margin-top: 3px; }
+.money { font-weight: bold; }
+.income { color: #14804a; }.expense { color: #bf3030; }
+.delete { width: auto; margin: 0; background: transparent; color: #687286; padding: 5px; }.delete:hover { background: #edf0f6; color: #172033; }
+@media (max-width: 640px) { .summary, form { grid-template-columns: 1fr; } .summary article { padding: 14px; } }
